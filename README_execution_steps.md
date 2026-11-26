@@ -36,7 +36,7 @@ Make sure the following tools are installed:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/AlishMaga/signup_automation_script.git
    ```
 
 2. Open the project folder:
@@ -92,15 +92,15 @@ npx playwright show-report
 
 ## Environment and Versions
 
-| Tool / Package   | Version                                     |
-| ---------------- | ------------------------------------------- |
-| Node.js          | 22.14.0                                     |
-| npm              | 10.9.2                                      |
-| Playwright       | 1.65.1                                      |
-| TypeScript       | 5.8.3                                       |
-| dotenv           | 18.0.10                                     |
-| mailslurp-client | 17.6.0                                      |
-| Browser          | Chromium                                    |
+| Tool / Package   | Version  |
+| ---------------- | -------- |
+| Node.js          | 22.14.0  |
+| npm              | 10.9.2   |
+| Playwright       | 1.65.1   |
+| TypeScript       | 5.8.3    |
+| dotenv           | 18.0.10  |
+| mailslurp-client | 17.6.0   |
+| Browser          | Chromium |
 
 ## Test Data
 
