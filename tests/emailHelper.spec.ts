@@ -9,7 +9,6 @@ test("MAIL_03 - Retrieve and extract OTP", async () => {
   const testOTP = "483921";
 
   // Send a test email to our inbox
-  // This simulates receiving a verification email
   const mailslurp = new (await import("mailslurp-client")).MailSlurp({
     apiKey: process.env.MAILSLURP_API_KEY!,
   });
